@@ -1,0 +1,9 @@
+{
+  "imageId": "skills",
+  "objectId": "sha256-11032548b6c3e0885571bdc3e96335cba204833abda78f229f626f6c64acd8d7",
+  "kind": "chunk",
+  "content": "source: skills/lantern-grant/SKILL.md\nlocator: lines 5-9\n\n# Lantern grant rule\nThis invented funding program is not real.\nThe machine-readable rule for preliminary screening is below. Passing does not guarantee eligibility, award or submission approval.\nRULE_JSON: {\"allowed_region\":\"North Hollow\",\"deadline_utc\":\"2027-02-01T00:00:00Z\",\"max_employees\":25,\"max_request_usd\":15000,\"minimum_months_open\":12,\"program\":\"Fictional Lantern Workshop Grant\",\"requires_owner_consent\":true,\"revision\":1}",
+  "start": 0,
+  "end": 492,
+  "stateRoot": "sha256-1561bab3087997a4fc1311168477a78f4beda5a90712dccf72d7b1f7cacdf692"
+}
