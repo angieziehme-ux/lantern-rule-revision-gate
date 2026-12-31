@@ -1,0 +1,14 @@
+{
+  "version_1": {
+    "status": "STALE_RULE"
+  },
+  "version_2": {
+    "status": "NOT_READY",
+    "rule_revision": 2,
+    "failed": [
+      "employees",
+      "request_usd"
+    ],
+    "missing": []
+  }
+}
