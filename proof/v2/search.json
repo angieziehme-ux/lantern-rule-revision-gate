@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-f3a4467ff342f3f2e49d737ac2712d25cef4a86aa77ccb741c9877b4cdb64eee",
+      "kind": "chunk",
+      "excerpt": "source: skills/lantern-grant/SKILL.md\nlocator: lines 5-9\n\n# Lantern grant rule\nThis invented funding program is not real.\nThe machine-readable rule for preliminary screening is below. Passing does not guarantee eligibility, award or submission approval.\nRULE_JSON: {\"allowed_region\":\"North Hollow\",\"deadline_utc\":\"2027-01-26T00:00:00Z\",\"max_employees\":12,\"max_request_usd\":10000,\"minimum_months_open\":12,\"program\":\"Fictional Lantern Workshop Grant\",\"requires_owner_consent\":true,\"revision\":2}",
+      "start": 0,
+      "end": 492,
+      "stateRoot": "sha256-f0c177ac37be98dfd53041aee47385d4f4ac3b1de4761b1a3650d12554fa0684",
+      "planRoot": "sha256-30ee833f6f5e9e894dcebf29445a02c4df09ae4a71135541cf9545144f4e7ae2",
+      "resultRoot": "sha256-2d21f8e068fb788bb8b7da318c13840afdde8219eb1c38ff92821909ddc1e7c7",
+      "receiptId": "qr_2b12edca0a974101af7afc00",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-6ed8b2678df99fe0f57bcccf92171fb44e0e7c81e2fb45e82b2fa7ac53c3d8a8",
+      "kind": "chunk",
+      "excerpt": "source: skills/lantern-grant/SKILL.md\nlocator: lines 1-4\n\n---\nname: lantern-grant\ndescription: Synthetic grant screening rule revision 2; demonstration only.\n---",
+      "start": 0,
+      "end": 161,
+      "stateRoot": "sha256-f0c177ac37be98dfd53041aee47385d4f4ac3b1de4761b1a3650d12554fa0684",
+      "planRoot": "sha256-30ee833f6f5e9e894dcebf29445a02c4df09ae4a71135541cf9545144f4e7ae2",
+      "resultRoot": "sha256-2d21f8e068fb788bb8b7da318c13840afdde8219eb1c38ff92821909ddc1e7c7",
+      "receiptId": "qr_2b12edca0a974101af7afc00",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_2b12edca0a974101af7afc00",
+      "stateRoot": "sha256-f0c177ac37be98dfd53041aee47385d4f4ac3b1de4761b1a3650d12554fa0684",
+      "planRoot": "sha256-30ee833f6f5e9e894dcebf29445a02c4df09ae4a71135541cf9545144f4e7ae2",
+      "resultRoot": "sha256-2d21f8e068fb788bb8b7da318c13840afdde8219eb1c38ff92821909ddc1e7c7",
+      "match": "all"
+    }
+  ]
+}
